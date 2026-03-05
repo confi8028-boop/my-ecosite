@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Stock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>My Stock</h1>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#add-product">Add Product</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- DASHBOARD SECTION -->
+    <section id="dashboard" class="section">
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Total Products</h3>
+                <p>120</p>
+            </div>
+            <div class="card">
+                <h3>In Stock</h3>
+                <p>85</p>
+            </div>
+            <div class="card">
+                <h3>Out of Stock</h3>
+                <p>35</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="section">
+        <h2>Products</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Product Name</th>
+                    <th>Category</th>
+                    <th>Stock</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>Keyboard</td>
+                    <td>Electronics</td>
+                    <td>20</td>
+                    <td>$25</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>Mouse</td>
+                    <td>Electronics</td>
+                    <td>15</td>
+                    <td>$10</td>
+                </tr>
+                <tr>
+                    <td>003</td>
+                    <td>Monitor</td>
+                    <td>Electronics</td>
+                    <td>5</td>
+                    <td>$150</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ADD PRODUCT SECTION -->
+    <section id="add-product" class="section">
+        <h2>Add Product</h2>
+        <form>
+            <input type="text" placeholder="Product Name" required>
+            <input type="text" placeholder="Category" required>
+            <input type="number" placeholder="Stock" required>
+            <input type="number" placeholder="Price" required>
+            <button type="submit">Add Product</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 My Stock. All rights reserved.</p>
+    </footer>
+</body>
+</html>
